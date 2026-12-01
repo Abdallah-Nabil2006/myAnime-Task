@@ -6,18 +6,6 @@ A production-ready Flutter application powered by the real **Kitsu API**, built 
 
 ---
 
-## Demo Video
-
-**[Watch Demo Video (1–2 min)](YOUR_VIDEO_LINK_HERE)**
-
-The recording demonstrates:
-- No internet connection → clear error message with a **Retry** button.
-- Loading **Upcoming** anime safely with fallbacks (`N/A`, placeholder image, `No description`).
-- Searching with no matching results (`No results for "..."`) and clearing search to restore the full list.
-- Two separate accounts on the same device maintaining independent favourites lists.
-
----
-
 ## Features & Architecture
 
 ### Implemented Features
