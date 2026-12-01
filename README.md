@@ -18,18 +18,6 @@ The recording demonstrates:
 
 ---
 
-## Screenshots
-
-| Login Screen | Home Screen | Upcoming Filter (Fallbacks) |
-| :---: | :---: | :---: |
-| ![Login Screen](screenshots/login.png) | ![Home Screen](screenshots/home.png) | ![Upcoming Anime](screenshots/upcoming.png) |
-
-| Search (No Results) | Favourites Screen | No Internet + Retry |
-| :---: | :---: | :---: |
-| ![Search No Results](screenshots/search_empty.png) | ![Favourites Screen](screenshots/favourites.png) | ![No Internet](screenshots/no_internet.png) |
-
----
-
 ## Features & Architecture
 
 ### Implemented Features
