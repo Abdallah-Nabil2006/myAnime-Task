@@ -1,1 +1,68 @@
-IyBNeUFuaW1lIOKAlCBQcm9mZXNzaW9uYWwgRmx1dHRlciBBbmltZSBBcHAKCkEgcHJvZHVjdGlvbi1yZWFkeSBGbHV0dGVyIGFwcGxpY2F0aW9uIHBvd2VyZWQgYnkgdGhlIHJlYWwgKipLaXRzdSBBUEkqKiwgYnVpbHQgd2l0aCBjbGVhbiBhcmNoaXRlY3R1cmUsIHJlc2lsaWVudCBlcnJvciBoYW5kbGluZywgaW5maW5pdGUtc2Nyb2xsIHBhZ2luYXRpb24sIG11bHRpLWFjY291bnQgbG9jYWwgYXV0aGVudGljYXRpb24sIHNlYXJjaCwgYW5kIHBlci11c2VyIGZhdm91cml0ZXMuCgo+ICoqQWxsb3dlZCBQYWNrYWdlcyBPbmx5OioqIGBkaW9gLCBgZ29fcm91dGVyYCwgYHNoYXJlZF9wcmVmZXJlbmNlc2AgKG5vIGV4dGVybmFsIHN0YXRlIG1hbmFnZW1lbnQgcGFja2FnZXMpLgoKLS0tCgojIyBGZWF0dXJlcyAmIEFyY2hpdGVjdHVyZQoKIyMjIEltcGxlbWVudGVkIEZlYXR1cmVzCi0gKipSZXNpbGllbnQgTmV0d29ya2luZyAoUGFydCBBKToqKgogIC0gU2luZ2xldG9uIGBBcGlDbGllbnRgIHdpdGggY2VudHJhbGl6ZWQgYERpb2AgYEJhc2VPcHRpb25zYCAoYGJhc2VVcmxgLCB0aW1lb3V0cywgYW5kIEtpdHN1IGBhcHBsaWNhdGlvbi92bmQuYXBpK2pzb25gIGhlYWRlcnMpLgogIC0gTnVsbC1zYWZlIGBBbmltZWAgbW9kZWwgd2l0aCBmYWxsYmFja3MgKGBOL0FgIHJhdGluZywgYE5vIGRlc2NyaXB0aW9uYCBzeW5vcHNpcywgcGxhY2Vob2xkZXIgcG9zdGVyIGltYWdlKSBhbmQgaXRlbS1sZXZlbCBgdHJ5L2NhdGNoYCBsaXN0IHBhcnNpbmcgc28gb25lIG1hbGZvcm1lZCBpdGVtIG5ldmVyIGNyYXNoZXMgdGhlIHNjcmVlbi4KICAtIFN0cnVjdHVyZWQgZXJyb3IgaGFuZGxpbmcgdmlhIGBBcGlFeGNlcHRpb25gIGV4dHJhY3RpbmcgYGVycm9yc1swXS5kZXRhaWxgIGZvciBLaXRzdSA0MDAvNDA2IGVycm9ycyAoZS5nLiwgYHBhZ2VbbGltaXRdPTI1YCDihpIgYCJMaW1pdCBleGNlZWRzIG1heGltdW0gcGFnZSBzaXplIG9mIDIwLiJgKS4KICAtIFNwYXJzZSBmaWVsZHNldHMgKGBmaWVsZHNbYW5pbWVdPWNhbm9uaWNhbFRpdGxlLHNsdWcsc3lub3BzaXMsYXZlcmFnZVJhdGluZyxlcGlzb2RlQ291bnQscG9zdGVySW1hZ2VgKSBvbiBldmVyeSByZXF1ZXN0LgogIC0gSW5maW5pdGUtc2Nyb2xsIHBhZ2luYXRpb24gKDIwIGl0ZW1zL3BhZ2UpIHdpdGggZHVwbGljYXRlLXJlcXVlc3QgZ3VhcmRzLCBlbmQtb2YtbGlzdCBkZXRlY3Rpb24gKGBsaW5rcy5uZXh0YCksIGJvdHRvbSBsb2FkaW5nIGluZGljYXRvciwgYFNuYWNrQmFyYCByZXRyeSBvbiBwYWdlIDIrIGVycm9ycywgYW5kIGBSZWZyZXNoSW5kaWNhdG9yYC4KLSAqKkNvcmUgQXBwIEZlYXR1cmVzIChQYXJ0IEIpOioqCiAgLSBNdWx0aS1hY2NvdW50ICoqU2lnbiB1cCAvIExvZyBpbiAvIExvZyBvdXQqKiBiYWNrZWQgYnkgYFNoYXJlZFByZWZlcmVuY2VzYCwgZm9ybSB2YWxpZGF0aW9uLCBhbmQgYEdvUm91dGVyYCBhdXRoZW50aWNhdGlvbiByZWRpcmVjdHMuCiAgLSBSZWFsLXRpbWUgKipTZWFyY2gqKiAoYGZpbHRlclt0ZXh0XWApIHdpdGggcmFjZS1jb25kaXRpb24gcHJvdGVjdGlvbiAoYF9yZXF1ZXN0SWRgKSBhbmQgZW1wdHktc3RhdGUgZmVlZGJhY2suCiAgLSBQZXItdXNlciAqKkZhdm91cml0ZXMqKiBzdG9yZWQgYnkgYW5pbWUgSUQgKGBmYXZfPHVzZXJuYW1lPmApLCBmZXRjaGVkIGluIGEgKipzaW5nbGUgYmF0Y2ggcmVxdWVzdCoqIChgR0VUIC9hbmltZT9maWx0ZXJbaWRdPS4uLmApLCB3aXRoIGltbWVkaWF0ZSByZW1vdmFsIGFuZCBEcmF3ZXIgbmF2aWdhdGlvbi4KCiMjIyBQcm9qZWN0IFN0cnVjdHVyZQpgYGB0ZXh0CmxpYi8K4pSc4pSA4pSAIG1haW4uZGFydCAgICAgICAgICAgICAgICAgICAgICAgICAjIEFwcCBlbnRyeSBwb2ludCAmIE1hdGVyaWFsQXBwLnJvdXRlcgrilJzilIDilIAgY29yZS8K4pSCICAg4pSc4pSA4pSAIG5ldHdvcmsvCuKUgiAgIOKUgiAgIOKUnOKUgOKUgCBhcGlfY2xpZW50LmRhcnQgICAgICAgICAgICMgU2luZ2xldG9uIERpbyBjbGllbnQgd2l0aCBLaXRzdSBCYXNlT3B0aW9ucwrilIIgICDilIIgICDilJTilIDilIAgYXBpX2V4Y2VwdGlvbi5kYXJ0ICAgICAgICAjIERpb0V4Y2VwdGlvbiAtPiB1c2VyLWZyaWVuZGx5IEFwaUV4Y2VwdGlvbgrilIIgICDilJTilIDilIAgcm91dGVyLwrilIIgICAgICAg4pSU4pSA4pSAIGFwcF9yb3V0ZXIuZGFydCAgICAgICAgICAgIyBTdGFuZGFyZCBHb1JvdXRlIGNvbmZpZyAmIGF1dGggcmVkaXJlY3QK4pSc4pSA4pSAIG1vZGVscy8K4pSCICAg4pSU4pSA4pSAIGFuaW1lLmRhcnQgICAgICAgICAgICAgICAgICAgICMgTnVsbC1zYWZlIEFuaW1lIG1vZGVsICYgSlNPTiBwYXJzaW5nCuKUnOKUgOKUgCBzZXJ2aWNlcy8K4pSCICAg4pSc4pSA4pSAIGFuaW1lX3NlcnZpY2UuZGFydCAgICAgICAgICAgICMgS2l0c3UgL2FuaW1lIEFQSSByZXF1ZXN0cyAmIHBhZ2luYXRpb24K4pSCICAg4pSc4pSA4pSAIGF1dGhfc2VydmljZS5kYXJ0ICAgICAgICAgICAgICMgTXVsdGktYWNjb3VudCBhdXRoIHZpYSBTaGFyZWRQcmVmZXJlbmNlcwrilIIgICDilJTilIDilIAgZmF2b3VyaXRlc19zZXJ2aWNlLmRhcnQgICAgICAgIyBQZXItdXNlciBmYXZvdXJpdGUgSURzIHN0b3JhZ2UK4pSc4pSA4pSAIHBhZ2VzLwrilIIgICDilJzilIDilIAgbG9naW5fcGFnZS5kYXJ0ICAgICAgICAgICAgICAgIyBMb2dpbiAmIFNpZ24gdXAgc2NyZWVuCuKUgiAgIOKUnOKUgOKUgCBob21lX3BhZ2UuZGFydCAgICAgICAgICAgICAgICAjIE1haW4gZ3JpZCwgc2VhcmNoLCBmaWx0ZXIsIHBhZ2luYXRpb24K4pSCICAg4pSU4pSA4pSAIGZhdm91cml0ZXNfcGFnZS5kYXJ0ICAgICAgICAgICMgQmF0Y2gtbG9hZGVkIGZhdm91cml0ZXMgZ3JpZArilJTilIDilIAgd2lkZ2V0cy8KICAgIOKUnOKUgOKUgCBhbmltZV9jYXJkLmRhcnQgICAgICAgICAgICAgICAjIFJldXNhYmxlIGFuaW1lIGNhcmQgd2l0aCBoZWFydCB0b2dnbGUKICAgIOKUlOKUgOKUgCBhcHBfZHJhd2VyLmRhcnQgICAgICAgICAgICAgICAjIE5hdmlnYXRpb24gZHJhd2VyICYgbG9nb3V0CgpgYGAKCi0tLQoKIyMgUGFydCBDOiBTcG90IHRoZSBQcm9ibGVtIOKAlCBnbyB2cyBwdXNoCgpTZXR1cDogYGRlYnVnUHJpbnQoIkhvbWU6IGluaXRTdGF0ZSIpYCBpcyBpbiBIb21lJ3MgYGluaXRTdGF0ZWAsIGFuZCBIb21lIGFuZCBGYXZvdXJpdGVzIGFyZSBub3JtYWwgYEdvUm91dGVgIHBhZ2VzIChubyBgU2hlbGxSb3V0ZWApLgoKIyMjIDEuIFRlc3QgMSAoYGNvbnRleHQuZ29gKSDigJQgd2h5IHdhcyB0aGUgaGVhcnQgdXBkYXRlZD8KYGNvbnRleHQuZ28oIi9ob21lIilgIHJlcGxhY2VzIHRoZSB3aG9sZSByb3V0ZSBzdGFjaywgc28gdGhlIG9sZCBIb21lIHBhZ2UgaXMgZGlzcG9zZWQgYW5kIGEgYnJhbmQtbmV3IG9uZSBpcyBidWlsdC4gVGhlIGNvbnNvbGUgcHJpbnRzIGAiSG9tZTogaW5pdFN0YXRlImAgYSBzZWNvbmQgdGltZSwgYGluaXRTdGF0ZWAgcmUtcnVucyB0aGUgaW5pdGlhbCBsb2FkLCBhbmQgdGhlIGZhdm91cml0ZSBJRHMgYXJlIHJlLXJlYWQgZnJvbSBgU2hhcmVkUHJlZmVyZW5jZXNgIOKAlCBzbyB0aGUgaGVhcnQgcmVmbGVjdHMgdGhlIHJlbW92YWwgYW5kIHNob3dzIHRoZSBjb3JyZWN0ICh1bmZpbGxlZCkgc3RhdGUuCgojIyMgMi4gVGVzdCAyIChgY29udGV4dC5wdXNoYCAvIGBwb3BgKSDigJQgd2h5IGlzIHRoZSBoZWFydCBzdGlsbCBmaWxsZWQ/CmBjb250ZXh0LnB1c2goIi9mYXYiKWAga2VlcHMgSG9tZSBhbGl2ZSB1bmRlcm5lYXRoIEZhdm91cml0ZXMgaW4gdGhlIG5hdmlnYXRpb24gc3RhY2suIFBvcHBpbmcgYmFjayBvbmx5IHJlc3VtZXMgSG9tZSBpbnN0ZWFkIG9mIHJlYnVpbGRpbmcgaXQsIHNvIGBpbml0U3RhdGVgIGRvZXMgKipub3QqKiBydW4gYWdhaW4g4oCUIHRoZSBjb25zb2xlIHNob3dzIG5vIG5ldyBgIkhvbWU6IGluaXRTdGF0ZSJgIOKAlCBub3RoaW5nIHJlLXJlYWRzIHRoZSBmYXZvdXJpdGVzLCBhbmQgSG9tZSBrZWVwcyBpdHMgb2xkIGBfZmF2b3VyaXRlSWRzYCBzZXQgaW4gaXRzIHN0YXRlLCBzbyB0aGUgaGVhcnQgc3RheXMgZmlsbGVkLgoKIyMjIDMuIFdoaWNoIHNjcmVlbiBpcyBjb3JyZWN0LCBhbmQgd2hpY2ggc2hvd3MgYW4gb2xkIGNvcHk/ClRoZSBGYXZvdXJpdGVzIHNjcmVlbiBpcyBjb3JyZWN0OiBpdCByZW1vdmVkIHRoZSBhbmltZSBmcm9tIGl0cyBvd24gbGlzdCByaWdodCBhd2F5LiBIb21lIGlzIHNob3dpbmcgYW4gb2xkIGNvcHkg4oCUIGl0cyBgX2Zhdm91cml0ZUlkc2Agc3RpbGwgY29udGFpbnMgdGhlIHJlbW92ZWQgYW5pbWUncyBJRCwgYmVjYXVzZSBub3RoaW5nIHRvbGQgSG9tZSB0aGF0IHRoZSBkYXRhIGNoYW5nZWQgd2hpbGUgaXQgd2FzIHNpdHRpbmcgdW5kZXJuZWF0aCBGYXZvdXJpdGVzLgoKIyMjIDQuIEhvdyB0byBmaXggVGVzdCAyIHdpdGggb25seSB3aGF0IHdlIGtub3cgc28gZmFyPwpSZWxvYWQgYWZ0ZXIgY29taW5nIGJhY2s6IGBhd2FpdCBjb250ZXh0LnB1c2goJy9mYXYnKTtgIGFuZCB0aGVuIHJlLXJlYWQgdGhlIGZhdm91cml0ZSBJRHMgZnJvbSB0aGUgc2VydmljZSBhbmQgY2FsbCBgc2V0U3RhdGVgIChjaGVja2luZyBgbW91bnRlZGAgYWZ0ZXIgdGhlIGBhd2FpdGApLiBUaGF0IGlzIGV4YWN0bHkgd2hhdCBgX25hdmlnYXRlVG9GYXYoKWAgaW4gYGhvbWVfcGFnZS5kYXJ0YCBhbHJlYWR5IGRvZXMuIFdoYXQgaXMgaGFyZCBvciB1Z2x5IGFib3V0IGl0OiBldmVyeSBwbGFjZSB0aGF0IG5hdmlnYXRlcyB0byBGYXZvdXJpdGVzIG11c3QgcmVtZW1iZXIgdG8gZG8gdGhpcyByZWxvYWQsIHRoZSBzYW1lIGNvZGUgaXMgZHVwbGljYXRlZCBhdCBldmVyeSBuYXZpZ2F0aW9uIGNhbGwsIGl0IGlzIGVhc3kgdG8gZm9yZ2V0IG9uZSwgYW5kIEhvbWUgc3RpbGwgY2Fubm90IGtub3cgaWYgZmF2b3VyaXRlcyBjaGFuZ2UgZnJvbSBhbnl3aGVyZSBlbHNlLgoKIyMjIDUuIFdvdWxkIHRoYXQgZml4IHN0aWxsIHdvcmsgd2l0aCAxMCBzY3JlZW5zIHNob3dpbmcgZmF2b3VyaXRlcz8KTm8uIFdpdGggMTAgc2NyZWVucywgdGhlIG1hbnVhbCBmaXggZG9lcyBub3Qgc2NhbGU6IGV2ZXJ5IHNjcmVlbiB3b3VsZCBuZWVkIGl0cyBvd24gcmVsb2FkLWFmdGVyLW5hdmlnYXRpb24gY29kZSBvbiBldmVyeSBwYXRoIHRoYXQgY2FuIGNoYW5nZSBmYXZvdXJpdGVzLCBzbyB0aGUgcmVmcmVzaCBsb2dpYyBtdWx0aXBsaWVzICgxMCBzY3JlZW5zIMOXIGV2ZXJ5IG5hdmlnYXRpb24pLCBvbmUgZm9yZ290dGVuIHJlbG9hZCBtZWFucyBvbmUgc3RhbGUgc2NyZWVuLCBhbmQgdGhlIHNhbWUgZGF0YSBsaXZlcyBhcyBzZXBhcmF0ZSBjb3BpZXMgaW4gZWFjaCBzY3JlZW4ncyBzdGF0ZS4gVGhhdCBpcyBleGFjdGx5IHRoZSBwcm9ibGVtIGEgc2hhcmVkIHN0YXRlIHNvbHV0aW9uIChsaWtlIFJpdmVycG9kLCB3aGljaCB3ZSBtZWV0IGluIFNlY3Rpb24gOCkgc29sdmVzOiBvbmUgc291cmNlIG9mIHRydXRoLCBhbmQgZXZlcnkgc2NyZWVuIHJlYnVpbGRzIGF1dG9tYXRpY2FsbHkgd2hlbiBpdCBjaGFuZ2VzLgo=
+# MyAnime — Professional Flutter Anime App
+
+A production-ready Flutter application powered by the real **Kitsu API**, built with clean architecture, resilient error handling, infinite-scroll pagination, multi-account local authentication, search, and per-user favourites.
+
+> **Allowed Packages Only:** `dio`, `go_router`, `shared_preferences` (no external state management packages).
+
+---
+
+## Features & Architecture
+
+### Implemented Features
+- **Resilient Networking (Part A):**
+  - Singleton `ApiClient` with centralized `Dio` `BaseOptions` (`baseUrl`, timeouts, and Kitsu `application/vnd.api+json` headers).
+  - Null-safe `Anime` model with fallbacks (`N/A` rating, `No description` synopsis, placeholder poster image) and item-level `try/catch` list parsing so one malformed item never crashes the screen.
+  - Structured error handling via `ApiException` extracting `errors[0].detail` for Kitsu 400/406 errors (e.g., `page[limit]=25` → `"Limit exceeds maximum page size of 20."`).
+  - Sparse fieldsets (`fields[anime]=canonicalTitle,slug,synopsis,averageRating,episodeCount,posterImage`) on every request.
+  - Infinite-scroll pagination (20 items/page) with duplicate-request guards, end-of-list detection (`links.next`), bottom loading indicator, `SnackBar` retry on page 2+ errors, and `RefreshIndicator`.
+- **Core App Features (Part B):**
+  - Multi-account **Sign up / Log in / Log out** backed by `SharedPreferences`, form validation, and `GoRouter` authentication redirects.
+  - Real-time **Search** (`filter[text]`) with race-condition protection (`_requestId`) and empty-state feedback.
+  - Per-user **Favourites** stored by anime ID (`fav_<username>`), fetched in a **single batch request** (`GET /anime?filter[id]=...`), with immediate removal and Drawer navigation.
+
+### Project Structure
+```text
+lib/
+├── main.dart                         # App entry point & MaterialApp.router
+├── core/
+│   ├── network/
+│   │   ├── api_client.dart           # Singleton Dio client with Kitsu BaseOptions
+│   │   └── api_exception.dart        # DioException -> user-friendly ApiException
+│   └── router/
+│       └── app_router.dart           # Standard GoRoute config & auth redirect
+├── models/
+│   └── anime.dart                    # Null-safe Anime model & JSON parsing
+├── services/
+│   ├── anime_service.dart            # Kitsu /anime API requests & pagination
+│   ├── auth_service.dart             # Multi-account auth via SharedPreferences
+│   └── favourites_service.dart       # Per-user favourite IDs storage
+├── pages/
+│   ├── login_page.dart               # Login & Sign up screen
+│   ├── home_page.dart                # Main grid, search, filter, pagination
+│   └── favourites_page.dart          # Batch-loaded favourites grid
+└── widgets/
+    ├── anime_card.dart               # Reusable anime card with heart toggle
+    └── app_drawer.dart               # Navigation drawer & logout
+
+```
+
+---
+
+## Part C: Spot the Problem — go vs push
+
+Setup: `debugPrint("Home: initState")` is in Home's `initState`, and Home and Favourites are normal `GoRoute` pages (no `ShellRoute`).
+
+### 1. Test 1 (`context.go`) — why was the heart updated?
+`context.go("/home")` replaces the whole route stack, so the old Home page is disposed and a brand-new one is built. The console prints `"Home: initState"` a second time, `initState` re-runs the initial load, and the favourite IDs are re-read from `SharedPreferences` — so the heart reflects the removal and shows the correct (unfilled) state.
+
+### 2. Test 2 (`context.push` / `pop`) — why is the heart still filled?
+`context.push("/fav")` keeps Home alive underneath Favourites in the navigation stack. Popping back only resumes Home instead of rebuilding it, so `initState` does **not** run again — the console shows no new `"Home: initState"` — nothing re-reads the favourites, and Home keeps its old `_favouriteIds` set in its state, so the heart stays filled.
+
+### 3. Which screen is correct, and which shows an old copy?
+The Favourites screen is correct: it removed the anime from its own list right away. Home is showing an old copy — its `_favouriteIds` still contains the removed anime's ID, because nothing told Home that the data changed while it was sitting underneath Favourites.
+
+### 4. How to fix Test 2 with only what we know so far?
+Reload after coming back: `await context.push('/fav');` and then re-read the favourite IDs from the service and call `setState` (checking `mounted` after the `await`). That is exactly what `_navigateToFav()` in `home_page.dart` already does. What is hard or ugly about it: every place that navigates to Favourites must remember to do this reload, the same code is duplicated at every navigation call, it is easy to forget one, and Home still cannot know if favourites change from anywhere else.
+
+### 5. Would that fix still work with 10 screens showing favourites?
+No. With 10 screens, the manual fix does not scale: every screen would need its own reload-after-navigation code on every path that can change favourites, so the refresh logic multiplies (10 screens × every navigation), one forgotten reload means one stale screen, and the same data lives as separate copies in each screen's state. That is exactly the problem a shared state solution (like Riverpod, which we meet in Section 8) solves: one source of truth, and every screen rebuilds automatically when it changes.
